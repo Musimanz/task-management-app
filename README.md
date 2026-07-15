@@ -1,16 +1,14 @@
-# Task Management App
+# Synapse | Minimalist Collaboration Planner (Live Preview: https://synapse-eight-wine.vercel.app/)
 
-A full-stack task management application built with React, HTML, CSS, Node.js, Express, and MongoDB.
+Synapse is a streamlined, full-stack workspace designed for team synchronization and project coordination. Built with React, Node.js, Express, and MongoDB, it eliminates the noise of traditional project management tools to provide teams with a fast, intuitive, and distraction-free environment for planning collaborative workflows in real-time.
 
 ## Features
 
-- Create tasks
-- View all tasks
-- Update task title, description, status, priority, and due date
-- Delete tasks
-- Track task status: pending, in-progress, completed
-- Frontend-backend integration using Axios
-- REST API with Express and MongoDB
+- **Streamlined Coordination:** Create, organize, and assign collective tasks instantly from a centralized dashboard.
+- **Granular Project Controls:** Keep initiatives aligned by tracking properties: title, description, status (Pending, In-Progress, Completed), priority levels, and target due dates.
+- **Focused Workspace UI:** A clean, distraction-free minimalist interface engineered to keep teams focused on execution over configuration.
+- **Unified Full-Stack Architecture:** Powered by a robust Node/Express REST API utilizing Axios for responsive updates and seamless frontend-backend communication.
+- **Persistent Cloud Data:** Backed by MongoDB to ensure team roadmap and sync data are securely preserved.
 
 ## Project Structure
 
