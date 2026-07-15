@@ -4,11 +4,14 @@ Synapse is a streamlined, full-stack workspace designed for team synchronization
 
 ## Features
 
-- **Streamlined Coordination:** Create, organize, and assign collective tasks instantly from a centralized dashboard.
-- **Granular Project Controls:** Keep initiatives aligned by tracking properties: title, description, status (Pending, In-Progress, Completed), priority levels, and target due dates.
-- **Focused Workspace UI:** A clean, distraction-free minimalist interface engineered to keep teams focused on execution over configuration.
-- **Unified Full-Stack Architecture:** Powered by a robust Node/Express REST API utilizing Axios for responsive updates and seamless frontend-backend communication.
-- **Persistent Cloud Data:** Backed by MongoDB to ensure team roadmap and sync data are securely preserved.
+- **Sync Your Team's Focus:** A minimalist collaborative planner designed to organize shared tasks, track progress in real-time, and maintain a seamless workflow.
+- **Dispatch Tasks:** Instantly assign work items with specific details, including "What needs to be done?" and detailed **Collaboration Notes**.
+- **Synapse Status Stages:** Track the lifecycle of any dispatch across clear, custom collaboration stages:
+  - **Backlog**
+  - **Active**
+  - **Synced**
+- **Dynamic Workspace Feed:** A centralized feed to monitor active dispatches, complete with real-time status badges, priority levels, and target due dates.
+- **Full CRUD Workspace Operations:** Seamlessly dispatch, edit, update, or delete tasks directly from the feed.
 
 ## Project Structure
 
