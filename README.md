@@ -118,7 +118,3 @@ http://localhost:5173
   "dueDate": "2026-05-15"
 }
 ```
-
-## Resume Description
-
-Task Management App - Built a full-stack task management application using React, HTML, CSS, Node.js, Express, and MongoDB that allows users to create, update, delete, and track tasks utilizing frontend-backend integration and CRUD operations.
