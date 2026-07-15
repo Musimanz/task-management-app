@@ -51,28 +51,28 @@ function TaskForm({ onSubmit, editingTask, onCancel }) {
 
   return (
     <form className="task-form" onSubmit={handleSubmit}>
-      <h2>{editingTask ? 'Update Task' : 'Create Task'}</h2>
+      <h2>{editingTask ? 'Update Task' : 'Dispatch Task'}</h2>
 
       <input
         type="text"
         name="title"
-        placeholder="Task title"
+        placeholder="What needs to be done?"
         value={formData.title}
         onChange={handleChange}
       />
 
       <textarea
         name="description"
-        placeholder="Task description"
+        placeholder="Collaboration notes..."
         value={formData.description}
         onChange={handleChange}
       />
 
       <div className="form-row">
         <select name="status" value={formData.status} onChange={handleChange}>
-          <option value="pending">Pending</option>
-          <option value="in-progress">In Progress</option>
-          <option value="completed">Completed</option>
+          <option value="pending">Backlog</option>
+          <option value="in-progress">Active</option>
+          <option value="completed">Synced</option>
         </select>
 
         <select name="priority" value={formData.priority} onChange={handleChange}>
@@ -90,7 +90,7 @@ function TaskForm({ onSubmit, editingTask, onCancel }) {
       />
 
       <div className="button-row">
-        <button type="submit">{editingTask ? 'Save Changes' : 'Add Task'}</button>
+        <button type="submit">{editingTask ? 'Save Changes' : 'Dispatch'}</button>
         {editingTask && (
           <button type="button" className="secondary" onClick={onCancel}>
             Cancel

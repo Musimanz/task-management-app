@@ -56,11 +56,17 @@ function App() {
   return (
     <main className="app">
       <section className="hero">
-        <div>
-          <p className="hero-label">TASK WORKSPACE</p>
-          <h1>Manage your tasks with clarity</h1>
-          <p>
-            Organize daily work, track progress, and keep every task in one clean dashboard.
+        <div className="hero-content">
+          <div className="brand-badge">
+            <p className="hero-label">S Y N A P S E</p>
+            <div className="sync-indicator">
+              <span className="pulse-dot"></span>
+              <span className="sync-text">Live Sync</span>
+            </div>
+          </div>
+          <h1>Sync your team's focus</h1>
+          <p className="hero-description">
+            A minimalist collaborative planner. Organize shared tasks, track progress in real-time, and stay in flow.
           </p>
         </div>
       </section>
@@ -74,7 +80,7 @@ function App() {
 
         <div className="tasks-panel">
           <div className="panel-header">
-            <h2>Your Tasks</h2>
+            <h2>Workspace Feed</h2>
             <button className="secondary" onClick={loadTasks}>Refresh</button>
           </div>
 
